@@ -71,7 +71,7 @@ $ export LOCALVERSION=-r32.5
 
 ```
 $ cd linux-tegra-4.9
-$ make mrproper
+$ make O=$TEGRA_KERNEL_OUT mrproper
 $ make O=$TEGRA_KERNEL_OUT tegra_defconfig 
 $ make O=$TEGRA_KERNEL_OUT zImage -j$(nproc)
 $ make O=$TEGRA_KERNEL_OUT dtbs -j$(nproc)
